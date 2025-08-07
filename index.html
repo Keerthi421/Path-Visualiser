@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pathfinding Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Pathfinding Visualizer</h1>
+  <div class="controls">
+    <select id="algo-select">
+      <option value="dijkstra">Dijkstra</option>
+      <option value="bfs">BFS</option>
+      <option value="dfs">DFS</option>
+    </select>
+    <button onclick="setPlacementMode()">Place Obstacles</button>
+    <button onclick="runAlgorithm()">Find Shortest Path</button>
+    <button onclick="clearGrid()">Clear Grid</button>
+    <button onclick="generateMaze()">Generate Maze</button>
+  </div>
+  <div id="grid-container"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
